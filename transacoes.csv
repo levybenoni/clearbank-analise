@@ -1,0 +1,28 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-08-03,CLI001,credito,4200.00,Salário agosto,salario
+2,2026-08-05,CLI002,debito,235.90,Supermercado,compra
+3,2026-08-07,CLI003,credito,2850.00,Salário agosto,salario
+4,2026-08-10,CLI001,debito,1450.00,Aluguel,conta
+5,2026-08-12,CLI004,debito,abc,Erro de sistema,compra
+6,2026-08-18,CLI002,credito,18500.00,Venda de veículo,transferencia
+7,2026-08-25,CLI003,debito,59.90,Streaming,assinatura
+8,2026-09-02,CLI001,credito,4200.00,Salário setembro,salario
+9,2026-09-04,,debito,300.00,Sem cliente,transferencia
+10,2026-09-08,CLI004,debito,389.40,"Mercado, feira e padaria",compra
+11,2026-09-11,CLI002,debito,178.35,Conta de luz,conta
+12,15/09/2026,CLI003,credito,950.00,Data fora do padrão,transferencia
+13,2026-09-17,CLI005,credito,10000.00,Resgate de investimento,investimento
+14,2026-09-22,CLI003,debito,12750.00,Transferência para terceiros,transferencia
+15,2026-09-29,CLI001,debito,99.90,Internet,conta
+16,2026-10-01,CLI001,credito,4200.00,Salário outubro,salario
+17,2026-10-05,CLI003,credito,2850.00,Salário outubro,salario
+18,2026-10-09,CLI002,pix,450.00,Tipo desconhecido,transferencia
+19,2026-10-13,CLI004,debito,642.75,Farmácia e mercado,compra
+20,2026-10-20,CLI005,debito,1200.00,Mensalidade da faculdade,conta
+,2026-10-23,CLI002,credito,500.00,Sem identificador,transferencia
+22,2026-10-28,CLI002,credito,3100.00,Salário outubro,salario
+23,2026-11-03,CLI001,credito,4200.00,Salário novembro,salario
+24,2026-11-06,CLI004,debito,215.60,Restaurante,compra
+25,2026-11-12,CLI005,credito,1500.00,Reembolso,transferencia
+26,2026-11-19,CLI003,debito,59.90,Streaming,assinatura
+27,2026-11-27,CLI002,debito,874.30,Black Friday,compra
