@@ -7,7 +7,7 @@ Projeto do desafio final de Python da disciplina Análise de Dados e Inteligênc
 ## Como executar
 
 1. Abra o arquivo `desafio-final.ipynb` no Google Colab ou no Jupyter Notebook (Python 3.10 ou superior).
-2. Deixe o arquivo `transacoes.csv` na mesma pasta do notebook. No Colab, envie o arquivo pelo painel de arquivos (ícone de pasta na lateral esquerda).
+2. Deixe o arquivo `transacoes.csv` na mesma pasta do notebook. O arquivo usado nos testes está neste repositório. No Colab, envie o arquivo pelo painel de arquivos (ícone de pasta na lateral esquerda).
 3. Execute todas as células em ordem.
 
 O `transacoes.csv` precisa ter estas colunas:
@@ -36,6 +36,7 @@ pip install pandas matplotlib
 | Arquivo | Descrição |
 |---|---|
 | `desafio-final.ipynb` | Notebook com o código e as saídas salvas |
+| `transacoes.csv` | Arquivo de transações usado nos testes (22 linhas válidas e 5 inválidas) |
 | `analise_pandas.py` | Versão da análise com pandas (gerada pelo notebook) |
 | `grafico.png` | Gráfico do saldo mensal (gerado pelo notebook) |
 
